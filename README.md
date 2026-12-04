@@ -1,57 +1,35 @@
-# Hi, I'm Evidence Anya 👋
+I'm a Computer Science student at MIVA Open University and a fellow on the Learn2Earn (Talent Nation) Full-Stack AI Engineering track, which I joined in July 2026. What's here is a mix of small projects, coursework and one team contribution. Most of my day-to-day practice lives in a private learning repository.
 
-Computer Science student at **MIVA Open University** and **Learn2Earn Fellow (Talent Nation)** on the **Full-Stack AI Engineering** track, since July 2026.
+### Currently
 
-I'm building my foundation in Python, web development and AI-powered automation, mostly through hands-on exercises and small projects.
+- Working through recursion, closures and decorators, and Big-O analysis in Python
+- Solving algorithm drills against unit tests
+- Learning to document automation projects properly, starting with AutoPulse
 
-## 🛠️ Tools I've built with
+### Projects
 
-- **Python**: exercises, algorithm drills and small command-line apps
-- **HTML, CSS, JavaScript**: my responsive portfolio website
-- **n8n**: an AI-assisted customer feedback workflow (AutoPulse)
-- **Webhooks, APIs and Google Sheets**: the data layer behind AutoPulse
-- **Git and GitHub**: version control and pull-request collaboration
-- **React, TypeScript, Supabase**: through the Lovable-generated AutoPulse dashboard (reviewed, not hand-written)
+**[Portfolio website](https://anyaevidence06-stack.github.io/cos106portfolio-/)** · HTML, CSS, JavaScript
 
-## 📌 Projects
+A multi-page site built for my Web Technologies coursework, with a small task planner and client-side form validation. [Code](https://github.com/anyaevidence06-stack/cos106portfolio-)
 
-### AutoPulse: AI-assisted customer feedback triage
-*Completed September 2026. The demo environment has expired, so the system is not currently live.*
+**AutoPulse** · n8n, webhooks, Google Sheets
 
-A feedback and reputation-management system designed for a multi-location auto-repair business.
+An AI-assisted customer feedback workflow for a multi-location auto-repair business, completed in September 2026. I designed the system, built the n8n workflow (sentiment and severity analysis, routing, and drafted replies that need human approval) and wrote the specification for the dashboard, which was generated with Lovable. The demo environment has expired and the repository is private.
 
-**My work**
-- Designed the system and built the **n8n workflow**: it uses AI to analyse each customer review for sentiment and severity, routes it (ready to post, private queue, manager alert or human review) and drafts a response.
-- Wrote the full product and API specification: the data contract, routing rules, safety rules (nothing is sent to a customer without human approval) and the dashboard screens.
+**[PracticePython](https://github.com/anyaevidence06-stack/PracticePython)** · Python
 
-**Generated with Lovable**
-- The React/TypeScript operations dashboard was **generated with Lovable from my specification**. It calls the workflow through a server-side proxy so the API secret never reaches the browser.
+My first Python exercises: input, conditionals, loops, lists and list comprehensions.
 
-The repository is private for now.
+**[Sudoku solver](https://github.com/anyaevidence06-stack/sudoko_solver)** · documentation
 
-### Personal portfolio website
-A responsive multi-page website built with HTML, CSS and JavaScript for my Web Technologies coursework, including a browser-based task planner and client-side form validation.
-🔗 [Live site](https://anyaevidence06-stack.github.io/cos106portfolio-/) · [Code](https://github.com/anyaevidence06-stack/cos106portfolio-)
+A backtracking solver written by other learners. I wrote the project README through two pull requests.
 
-### PracticePython solutions
-My early Python fundamentals practice from PracticePython.org: user input, conditionals, loops, list operations and list comprehensions.
-🔗 [Repository](https://github.com/anyaevidence06-stack/PracticePython)
+### Tools and concepts I've used
 
-### Sudoku solver (team project: documentation)
-A backtracking Sudoku solver by its original authors. **My contribution was the project README**, merged through two pull requests. The solver code is not mine.
-🔗 [Repository](https://github.com/anyaevidence06-stack/sudoko_solver)
+Python · HTML · CSS · JavaScript · Git and GitHub · n8n · webhooks and APIs · Google Sheets
 
-## 🐍 What I've been practising in Python
-Some of this comes from my fellowship and some from self-study (PracticePython, HackerRank, LeetCode, 100 Days of Python). This code is private for now.
-- **Recursion:** drills written without loops, comprehensions or `sum()` and checked by unit tests; Tower of Hanoi
-- **Closures and decorators:** state kept with `nonlocal`, call counters, execution timers, `functools.wraps`, a memoizing decorator factory
-- **Algorithm drills:** FizzBuzz, missing number, list rotation, removing duplicates, character counts, list intersection, matrix sums, temperature conversion
-- **Object-oriented programming:** classes, `__str__`/`__repr__`, inheritance with `super()`
-- **Small apps:** a command-line to-do list and task manager, a calculator, a Tkinter tip calculator
+Recursion · closures and decorators · basic object-oriented programming
 
-## 🎯 Currently learning
-- Big-O analysis and hash maps
-- Building and documenting AI automation projects end to end
+### Links
 
-## 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/evidence-anya) · [Portfolio](https://anyaevidence06-stack.github.io/cos106portfolio-/)
+[Portfolio](https://anyaevidence06-stack.github.io/cos106portfolio-/) · [LinkedIn](https://www.linkedin.com/in/evidence-anya)
