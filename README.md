@@ -51,10 +51,8 @@ A command-line tool that validates and solves 9×9 Sudoku puzzles with recursion
 
 ## 🤝 Contributions
 
-| Repository | Pull request | What it did | Status |
-|---|---|---|---|
-| [NueloSE/sudoko_solver](https://github.com/NueloSE/sudoko_solver) | [#3](https://github.com/NueloSE/sudoko_solver/pull/3) | Created the project README | Merged |
-| [NueloSE/sudoko_solver](https://github.com/NueloSE/sudoko_solver) | [#4](https://github.com/NueloSE/sudoko_solver/pull/4) | Expanded the README with usage details and corrections | Merged |
+- <img src="https://img.shields.io/badge/merged-8250DF?style=flat-square&logo=github&logoColor=white" alt="Merged"> **[NueloSE/sudoko_solver #3](https://github.com/NueloSE/sudoko_solver/pull/3):** created the project README
+- <img src="https://img.shields.io/badge/merged-8250DF?style=flat-square&logo=github&logoColor=white" alt="Merged"> **[NueloSE/sudoko_solver #4](https://github.com/NueloSE/sudoko_solver/pull/4):** expanded the README with usage details and corrections
 
 ## 🌱 Currently learning and exploring
 
